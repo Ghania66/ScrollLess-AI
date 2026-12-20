@@ -1,0 +1,631 @@
+timestamp,app_name,category,duration_sec,reopen_count_30m,user_current_goal,is_distracted,hour,day_of_week
+2026-12-05 20:12:00.000000,WhatsApp,Communication,59,1,Preparing for exams,0,20,5
+2026-12-05 20:44:03.052464,WhatsApp,Communication,21,1,Studying Python,0,20,5
+2026-12-05 21:16:06.104928,Facebook,Social Media,74,7,Studying Python,1,21,5
+2026-12-05 21:48:09.157392,Instagram,Social Media,78,6,Studying Python,1,21,5
+2026-12-05 22:20:12.209856,Chrome,Browsing,86,5,Preparing for exams,1,22,5
+2026-12-05 22:52:15.262321,WhatsApp,Communication,14,1,Working on a project,0,22,5
+2026-12-05 23:24:18.314785,Instagram,Social Media,124,5,Working on a project,1,23,5
+2026-12-05 23:56:21.367249,TikTok,Social Media,18,2,Preparing for exams,0,23,5
+2026-12-06 00:28:24.419713,YouTube,Entertainment,92,1,Relaxing,1,0,6
+2026-12-06 01:00:27.472178,Instagram,Social Media,82,2,Working on a project,1,1,6
+2026-12-06 01:32:30.524642,Facebook,Social Media,51,2,Preparing for exams,0,1,6
+2026-12-06 02:04:33.577106,WhatsApp,Communication,85,2,Studying Python,0,2,6
+2026-12-06 02:36:36.629570,Notion,Productivity,11,0,Preparing for exams,0,2,6
+2026-12-06 03:08:39.682034,Python IDE,Productivity,25,1,Working on a project,0,3,6
+2026-12-06 03:40:42.734499,Instagram,Social Media,65,3,Preparing for exams,1,3,6
+2026-12-06 04:12:45.786963,Notion,Productivity,14,1,Completing an assignment,0,4,6
+2026-12-06 04:44:48.839427,WhatsApp,Communication,134,2,Studying Python,0,4,6
+2026-12-06 05:16:51.891891,YouTube,Entertainment,32,0,Completing an assignment,0,5,6
+2026-12-06 05:48:54.944356,TikTok,Social Media,13,7,Completing an assignment,1,5,6
+2026-12-06 06:20:57.996820,YouTube,Entertainment,111,0,Relaxing,1,6,6
+2026-12-06 06:53:01.049284,Netflix,Entertainment,31,1,Studying Python,0,6,6
+2026-12-06 07:25:04.101748,Notion,Productivity,40,2,Working on a project,0,7,6
+2026-12-06 07:57:07.154213,YouTube,Entertainment,201,3,Studying Python,1,7,6
+2026-12-06 08:29:10.206677,TikTok,Social Media,21,5,Completing an assignment,1,8,6
+2026-12-06 09:01:13.259141,Chrome,Browsing,52,6,Studying Python,1,9,6
+2026-12-06 09:33:16.311605,YouTube,Entertainment,170,2,Working on a project,0,9,6
+2026-12-06 10:05:19.364069,Instagram,Social Media,66,7,Studying Python,0,10,6
+2026-12-06 10:37:22.416534,TikTok,Social Media,22,8,Completing an assignment,0,10,6
+2026-12-06 11:09:25.468998,WhatsApp,Communication,17,1,Studying Python,0,11,6
+2026-12-06 11:41:28.521462,TikTok,Social Media,79,2,No active task,1,11,6
+2026-12-06 12:13:31.573926,TikTok,Social Media,81,6,Studying Python,1,12,6
+2026-12-06 12:45:34.626391,Netflix,Entertainment,28,3,Preparing for exams,0,12,6
+2026-12-06 13:17:37.678855,Instagram,Social Media,80,7,Relaxing,1,13,6
+2026-12-06 13:49:40.731319,Facebook,Social Media,70,3,Working on a project,0,13,6
+2026-12-06 14:21:43.783783,Facebook,Social Media,22,11,Preparing for exams,1,14,6
+2026-12-06 14:53:46.836248,Chrome,Browsing,57,1,Relaxing,1,14,6
+2026-12-06 15:25:49.888712,Notion,Productivity,17,5,Studying Python,1,15,6
+2026-12-06 15:57:52.941176,Chrome,Browsing,145,8,Studying Python,1,15,6
+2026-12-06 16:29:55.993640,Chrome,Browsing,33,5,Preparing for exams,1,16,6
+2026-12-06 17:01:59.046104,TikTok,Social Media,22,8,No active task,1,17,6
+2026-12-06 17:34:02.098569,Python IDE,Productivity,10,2,Working on a project,0,17,6
+2026-12-06 18:06:05.151033,YouTube,Entertainment,27,3,Preparing for exams,0,18,6
+2026-12-06 18:38:08.203497,Facebook,Social Media,99,3,Relaxing,1,18,6
+2026-12-06 19:10:11.255961,TikTok,Social Media,64,3,Studying Python,1,19,6
+2026-12-06 19:42:14.308426,Netflix,Entertainment,15,1,Relaxing,0,19,6
+2026-12-06 20:14:17.360890,WhatsApp,Communication,86,0,Working on a project,0,20,6
+2026-12-06 20:46:20.413354,YouTube,Entertainment,59,1,Working on a project,1,20,6
+2026-12-06 21:18:23.465818,TikTok,Social Media,235,1,Working on a project,1,21,6
+2026-12-06 21:50:26.518282,Python IDE,Productivity,66,0,Working on a project,0,21,6
+2026-12-06 22:22:29.570747,YouTube,Entertainment,46,1,Relaxing,1,22,6
+2026-12-06 22:54:32.623211,Netflix,Entertainment,41,1,Working on a project,1,22,6
+2026-12-06 23:26:35.675675,YouTube,Entertainment,57,2,Studying Python,0,23,6
+2026-12-06 23:58:38.728139,Facebook,Social Media,14,2,Preparing for exams,1,23,6
+2026-12-07 00:30:41.780604,TikTok,Social Media,73,8,Completing an assignment,1,0,0
+2026-12-07 01:02:44.833068,Python IDE,Productivity,35,2,No active task,0,1,0
+2026-12-07 01:34:47.885532,Instagram,Social Media,137,2,Studying Python,1,1,0
+2026-12-07 02:06:50.937996,WhatsApp,Communication,10,1,Studying Python,0,2,0
+2026-12-07 02:38:53.990461,TikTok,Social Media,34,7,Preparing for exams,1,2,0
+2026-12-07 03:10:57.042925,TikTok,Social Media,117,7,Studying Python,1,3,0
+2026-12-07 03:43:00.095389,Netflix,Entertainment,24,1,Studying Python,1,3,0
+2026-12-07 04:15:03.147853,Netflix,Entertainment,10,1,Completing an assignment,0,4,0
+2026-12-07 04:47:06.200317,WhatsApp,Communication,33,0,Working on a project,0,4,0
+2026-12-07 05:19:09.252782,YouTube,Entertainment,87,2,Relaxing,0,5,0
+2026-12-07 05:51:12.305246,Python IDE,Productivity,20,1,Preparing for exams,0,5,0
+2026-12-07 06:23:15.357710,YouTube,Entertainment,47,4,Studying Python,0,6,0
+2026-12-07 06:55:18.410174,Chrome,Browsing,169,1,No active task,0,6,0
+2026-12-07 07:27:21.462639,Google Classroom,Education,18,0,Relaxing,0,7,0
+2026-12-07 07:59:24.515103,Chrome,Browsing,214,1,Working on a project,0,7,0
+2026-12-07 08:31:27.567567,YouTube,Entertainment,18,7,Studying Python,0,8,0
+2026-12-07 09:03:30.620031,Notion,Productivity,48,1,Relaxing,0,9,0
+2026-12-07 09:35:33.672496,WhatsApp,Communication,21,2,Working on a project,0,9,0
+2026-12-07 10:07:36.724960,Python IDE,Productivity,43,1,Studying Python,0,10,0
+2026-12-07 10:39:39.777424,Chrome,Browsing,10,5,Studying Python,1,10,0
+2026-12-07 11:11:42.829888,Instagram,Social Media,15,9,Preparing for exams,1,11,0
+2026-12-07 11:43:45.882352,Instagram,Social Media,21,2,Preparing for exams,1,11,0
+2026-12-07 12:15:48.934817,YouTube,Entertainment,53,3,No active task,0,12,0
+2026-12-07 12:47:51.987281,Netflix,Entertainment,106,2,Working on a project,1,12,0
+2026-12-07 13:19:55.039745,Python IDE,Productivity,48,3,Studying Python,0,13,0
+2026-12-07 13:51:58.092209,WhatsApp,Communication,27,1,No active task,0,13,0
+2026-12-07 14:24:01.144674,Google Classroom,Education,31,0,Completing an assignment,0,14,0
+2026-12-07 14:56:04.197138,Instagram,Social Media,24,4,Studying Python,1,14,0
+2026-12-07 15:28:07.249602,Chrome,Browsing,87,2,Studying Python,0,15,0
+2026-12-07 16:00:10.302066,Instagram,Social Media,19,6,Completing an assignment,0,16,0
+2026-12-07 16:32:13.354531,TikTok,Social Media,104,3,Preparing for exams,1,16,0
+2026-12-07 17:04:16.406995,Notion,Productivity,60,0,Studying Python,0,17,0
+2026-12-07 17:36:19.459459,TikTok,Social Media,22,3,Completing an assignment,0,17,0
+2026-12-07 18:08:22.511923,Python IDE,Productivity,30,1,Studying Python,0,18,0
+2026-12-07 18:40:25.564387,Python IDE,Productivity,55,1,Preparing for exams,0,18,0
+2026-12-07 19:12:28.616852,Instagram,Social Media,11,1,Studying Python,0,19,0
+2026-12-07 19:44:31.669316,WhatsApp,Communication,43,1,Preparing for exams,0,19,0
+2026-12-07 20:16:34.721780,TikTok,Social Media,18,0,Completing an assignment,0,20,0
+2026-12-07 20:48:37.774244,Netflix,Entertainment,67,4,Studying Python,1,20,0
+2026-12-07 21:20:40.826709,Chrome,Browsing,49,1,Relaxing,1,21,0
+2026-12-07 21:52:43.879173,Netflix,Entertainment,73,6,Completing an assignment,0,21,0
+2026-12-07 22:24:46.931637,YouTube,Entertainment,32,3,Preparing for exams,1,22,0
+2026-12-07 22:56:49.984101,TikTok,Social Media,71,4,Relaxing,0,22,0
+2026-12-07 23:28:53.036565,WhatsApp,Communication,100,0,Relaxing,0,23,0
+2026-12-08 00:00:56.089030,WhatsApp,Communication,92,1,Studying Python,0,0,1
+2026-12-08 00:32:59.141494,Chrome,Browsing,61,0,Relaxing,1,0,1
+2026-12-08 01:05:02.193958,Facebook,Social Media,40,4,Completing an assignment,0,1,1
+2026-12-08 01:37:05.246422,Facebook,Social Media,23,3,No active task,1,1,1
+2026-12-08 02:09:08.298887,Netflix,Entertainment,52,0,Preparing for exams,0,2,1
+2026-12-08 02:41:11.351351,WhatsApp,Communication,10,0,Completing an assignment,0,2,1
+2026-12-08 03:13:14.403815,Python IDE,Productivity,67,2,No active task,0,3,1
+2026-12-08 03:45:17.456279,Chrome,Browsing,12,3,Studying Python,0,3,1
+2026-12-08 04:17:20.508744,Chrome,Browsing,82,1,Working on a project,0,4,1
+2026-12-08 04:49:23.561208,Facebook,Social Media,314,2,No active task,1,4,1
+2026-12-08 05:21:26.613672,YouTube,Entertainment,32,5,Preparing for exams,1,5,1
+2026-12-08 05:53:29.666136,Notion,Productivity,25,1,Relaxing,0,5,1
+2026-12-08 06:25:32.718600,YouTube,Entertainment,54,4,Studying Python,1,6,1
+2026-12-08 06:57:35.771065,Instagram,Social Media,65,5,Studying Python,0,6,1
+2026-12-08 07:29:38.823529,WhatsApp,Communication,49,1,Preparing for exams,0,7,1
+2026-12-08 08:01:41.875993,Python IDE,Productivity,36,1,Completing an assignment,0,8,1
+2026-12-08 08:33:44.928457,Chrome,Browsing,17,1,Studying Python,1,8,1
+2026-12-08 09:05:47.980922,TikTok,Social Media,65,7,Working on a project,1,9,1
+2026-12-08 09:37:51.033386,Chrome,Browsing,93,5,Relaxing,0,9,1
+2026-12-08 10:09:54.085850,Facebook,Social Media,49,6,Working on a project,1,10,1
+2026-12-08 10:41:57.138314,Instagram,Social Media,96,4,Studying Python,0,10,1
+2026-12-08 11:14:00.190779,TikTok,Social Media,57,2,Working on a project,0,11,1
+2026-12-08 11:46:03.243243,TikTok,Social Media,10,8,Completing an assignment,0,11,1
+2026-12-08 12:18:06.295707,Chrome,Browsing,108,5,Preparing for exams,0,12,1
+2026-12-08 12:50:09.348171,Notion,Productivity,48,4,Relaxing,0,12,1
+2026-12-08 13:22:12.400635,Facebook,Social Media,79,5,Studying Python,0,13,1
+2026-12-08 13:54:15.453100,Python IDE,Productivity,32,0,Studying Python,0,13,1
+2026-12-08 14:26:18.505564,TikTok,Social Media,167,6,Studying Python,1,14,1
+2026-12-08 14:58:21.558028,Instagram,Social Media,95,8,Relaxing,0,14,1
+2026-12-08 15:30:24.610492,Facebook,Social Media,92,7,Preparing for exams,1,15,1
+2026-12-08 16:02:27.662957,YouTube,Entertainment,59,1,Relaxing,0,16,1
+2026-12-08 16:34:30.715421,Instagram,Social Media,54,5,Studying Python,0,16,1
+2026-12-08 17:06:33.767885,WhatsApp,Communication,23,0,Completing an assignment,0,17,1
+2026-12-08 17:38:36.820349,TikTok,Social Media,50,4,Working on a project,1,17,1
+2026-12-08 18:10:39.872813,Instagram,Social Media,129,6,Studying Python,0,18,1
+2026-12-08 18:42:42.925278,Python IDE,Productivity,16,1,Studying Python,0,18,1
+2026-12-08 19:14:45.977742,YouTube,Entertainment,252,0,Relaxing,0,19,1
+2026-12-08 19:46:49.030206,YouTube,Entertainment,23,4,Studying Python,1,19,1
+2026-12-08 20:18:52.082670,Netflix,Entertainment,93,0,Working on a project,0,20,1
+2026-12-08 20:50:55.135135,Chrome,Browsing,48,3,Studying Python,1,20,1
+2026-12-08 21:22:58.187599,TikTok,Social Media,192,1,Working on a project,1,21,1
+2026-12-08 21:55:01.240063,Instagram,Social Media,30,1,Relaxing,1,21,1
+2026-12-08 22:27:04.292527,Netflix,Entertainment,46,2,Studying Python,0,22,1
+2026-12-08 22:59:07.344992,Instagram,Social Media,52,3,Relaxing,1,22,1
+2026-12-08 23:31:10.397456,Notion,Productivity,52,0,Completing an assignment,0,23,1
+2026-12-09 00:03:13.449920,YouTube,Entertainment,58,1,No active task,1,0,2
+2026-12-09 00:35:16.502384,TikTok,Social Media,161,8,Studying Python,1,0,2
+2026-12-09 01:07:19.554848,YouTube,Entertainment,29,0,Working on a project,1,1,2
+2026-12-09 01:39:22.607313,Instagram,Social Media,127,7,Studying Python,1,1,2
+2026-12-09 02:11:25.659777,Google Classroom,Education,46,1,Preparing for exams,0,2,2
+2026-12-09 02:43:28.712241,Chrome,Browsing,150,3,Studying Python,1,2,2
+2026-12-09 03:15:31.764705,Python IDE,Productivity,62,0,Preparing for exams,0,3,2
+2026-12-09 03:47:34.817170,Netflix,Entertainment,112,5,Completing an assignment,0,3,2
+2026-12-09 04:19:37.869634,Netflix,Entertainment,10,3,Completing an assignment,0,4,2
+2026-12-09 04:51:40.922098,Python IDE,Productivity,52,1,Studying Python,0,4,2
+2026-12-09 05:23:43.974562,WhatsApp,Communication,25,1,Studying Python,0,5,2
+2026-12-09 05:55:47.027027,Netflix,Entertainment,49,2,Studying Python,1,5,2
+2026-12-09 06:27:50.079491,Python IDE,Productivity,49,2,No active task,0,6,2
+2026-12-09 06:59:53.131955,Instagram,Social Media,22,5,Completing an assignment,0,6,2
+2026-12-09 07:31:56.184419,TikTok,Social Media,277,6,Studying Python,1,7,2
+2026-12-09 08:03:59.236883,TikTok,Social Media,20,7,Studying Python,1,8,2
+2026-12-09 08:36:02.289348,Chrome,Browsing,191,1,Relaxing,0,8,2
+2026-12-09 09:08:05.341812,Facebook,Social Media,157,5,Preparing for exams,1,9,2
+2026-12-09 09:40:08.394276,Google Classroom,Education,32,3,Studying Python,0,9,2
+2026-12-09 10:12:11.446740,TikTok,Social Media,67,8,Completing an assignment,1,10,2
+2026-12-09 10:44:14.499205,Notion,Productivity,31,1,Preparing for exams,0,10,2
+2026-12-09 11:16:17.551669,Chrome,Browsing,119,4,Preparing for exams,0,11,2
+2026-12-09 11:48:20.604133,YouTube,Entertainment,10,3,Preparing for exams,1,11,2
+2026-12-09 12:20:23.656597,Chrome,Browsing,394,3,Studying Python,0,12,2
+2026-12-09 12:52:26.709062,WhatsApp,Communication,33,3,Preparing for exams,0,12,2
+2026-12-09 13:24:29.761526,Facebook,Social Media,126,6,Preparing for exams,1,13,2
+2026-12-09 13:56:32.813990,Python IDE,Productivity,142,2,Studying Python,0,13,2
+2026-12-09 14:28:35.866454,Python IDE,Productivity,60,1,Working on a project,0,14,2
+2026-12-09 15:00:38.918918,TikTok,Social Media,53,8,Preparing for exams,1,15,2
+2026-12-09 15:32:41.971383,TikTok,Social Media,83,4,Preparing for exams,1,15,2
+2026-12-09 16:04:45.023847,Facebook,Social Media,65,11,Studying Python,1,16,2
+2026-12-09 16:36:48.076311,Facebook,Social Media,125,9,Completing an assignment,1,16,2
+2026-12-09 17:08:51.128775,Notion,Productivity,21,1,Preparing for exams,0,17,2
+2026-12-09 17:40:54.181240,Notion,Productivity,14,1,Preparing for exams,0,17,2
+2026-12-09 18:12:57.233704,Facebook,Social Media,61,3,No active task,0,18,2
+2026-12-09 18:45:00.286168,YouTube,Entertainment,55,4,Preparing for exams,0,18,2
+2026-12-09 19:17:03.338632,Google Classroom,Education,79,2,Studying Python,0,19,2
+2026-12-09 19:49:06.391096,Facebook,Social Media,23,9,Studying Python,0,19,2
+2026-12-09 20:21:09.443561,Instagram,Social Media,16,6,Preparing for exams,1,20,2
+2026-12-09 20:53:12.496025,Instagram,Social Media,85,3,No active task,0,20,2
+2026-12-09 21:25:15.548489,WhatsApp,Communication,41,2,Studying Python,0,21,2
+2026-12-09 21:57:18.600953,Facebook,Social Media,61,9,Completing an assignment,1,21,2
+2026-12-09 22:29:21.653418,TikTok,Social Media,49,8,Completing an assignment,0,22,2
+2026-12-09 23:01:24.705882,Chrome,Browsing,415,0,No active task,0,23,2
+2026-12-09 23:33:27.758346,Google Classroom,Education,42,1,Studying Python,0,23,2
+2026-12-10 00:05:30.810810,Google Classroom,Education,49,1,Relaxing,0,0,3
+2026-12-10 00:37:33.863275,WhatsApp,Communication,13,2,Studying Python,0,0,3
+2026-12-10 01:09:36.915739,Python IDE,Productivity,33,1,Studying Python,0,1,3
+2026-12-10 01:41:39.968203,WhatsApp,Communication,16,2,Relaxing,0,1,3
+2026-12-10 02:13:43.020667,Google Classroom,Education,40,2,Working on a project,0,2,3
+2026-12-10 02:45:46.073131,Facebook,Social Media,33,2,Relaxing,0,2,3
+2026-12-10 03:17:49.125596,Notion,Productivity,54,0,Preparing for exams,1,3,3
+2026-12-10 03:49:52.178060,Instagram,Social Media,142,3,No active task,0,3,3
+2026-12-10 04:21:55.230524,Chrome,Browsing,16,3,Completing an assignment,1,4,3
+2026-12-10 04:53:58.282988,TikTok,Social Media,83,5,Studying Python,1,4,3
+2026-12-10 05:26:01.335453,Notion,Productivity,25,0,Studying Python,0,5,3
+2026-12-10 05:58:04.387917,Chrome,Browsing,57,3,Completing an assignment,1,5,3
+2026-12-10 06:30:07.440381,Instagram,Social Media,25,9,Studying Python,1,6,3
+2026-12-10 07:02:10.492845,WhatsApp,Communication,38,2,Studying Python,0,7,3
+2026-12-10 07:34:13.545310,Netflix,Entertainment,129,1,Studying Python,0,7,3
+2026-12-10 08:06:16.597774,WhatsApp,Communication,29,0,Studying Python,0,8,3
+2026-12-10 08:38:19.650238,Chrome,Browsing,42,4,Preparing for exams,0,8,3
+2026-12-10 09:10:22.702702,Google Classroom,Education,43,1,Studying Python,0,9,3
+2026-12-10 09:42:25.755166,Google Classroom,Education,30,3,Completing an assignment,0,9,3
+2026-12-10 10:14:28.807631,YouTube,Entertainment,25,3,No active task,0,10,3
+2026-12-10 10:46:31.860095,YouTube,Entertainment,43,2,Working on a project,1,10,3
+2026-12-10 11:18:34.912559,Python IDE,Productivity,10,2,Preparing for exams,0,11,3
+2026-12-10 11:50:37.965023,Chrome,Browsing,96,2,Studying Python,1,11,3
+2026-12-10 12:22:41.017488,Netflix,Entertainment,21,3,Preparing for exams,0,12,3
+2026-12-10 12:54:44.069952,Netflix,Entertainment,114,7,Studying Python,1,12,3
+2026-12-10 13:26:47.122416,Facebook,Social Media,59,6,Working on a project,1,13,3
+2026-12-10 13:58:50.174880,TikTok,Social Media,33,7,Studying Python,0,13,3
+2026-12-10 14:30:53.227344,Instagram,Social Media,36,6,Working on a project,1,14,3
+2026-12-10 15:02:56.279809,TikTok,Social Media,21,7,Working on a project,1,15,3
+2026-12-10 15:34:59.332273,YouTube,Entertainment,163,2,No active task,0,15,3
+2026-12-10 16:07:02.384737,Chrome,Browsing,59,2,No active task,0,16,3
+2026-12-10 16:39:05.437201,Facebook,Social Media,299,9,Studying Python,1,16,3
+2026-12-10 17:11:08.489666,TikTok,Social Media,29,2,Studying Python,1,17,3
+2026-12-10 17:43:11.542130,YouTube,Entertainment,59,3,Studying Python,1,17,3
+2026-12-10 18:15:14.594594,Netflix,Entertainment,33,3,Preparing for exams,1,18,3
+2026-12-10 18:47:17.647058,YouTube,Entertainment,76,1,Studying Python,0,18,3
+2026-12-10 19:19:20.699523,TikTok,Social Media,50,2,Relaxing,0,19,3
+2026-12-10 19:51:23.751987,Instagram,Social Media,141,2,Preparing for exams,1,19,3
+2026-12-10 20:23:26.804451,Google Classroom,Education,36,1,Preparing for exams,0,20,3
+2026-12-10 20:55:29.856915,Facebook,Social Media,55,4,No active task,0,20,3
+2026-12-10 21:27:32.909379,Facebook,Social Media,166,2,Completing an assignment,1,21,3
+2026-12-10 21:59:35.961844,Chrome,Browsing,23,2,Studying Python,1,21,3
+2026-12-10 22:31:39.014308,Facebook,Social Media,95,3,Relaxing,1,22,3
+2026-12-10 23:03:42.066772,TikTok,Social Media,57,7,Working on a project,1,23,3
+2026-12-10 23:35:45.119236,TikTok,Social Media,53,3,Completing an assignment,1,23,3
+2026-12-11 00:07:48.171701,Instagram,Social Media,18,4,Studying Python,1,0,4
+2026-12-11 00:39:51.224165,WhatsApp,Communication,60,1,No active task,0,0,4
+2026-12-11 01:11:54.276629,WhatsApp,Communication,39,1,Relaxing,0,1,4
+2026-12-11 01:43:57.329093,Notion,Productivity,99,1,Studying Python,0,1,4
+2026-12-11 02:16:00.381558,WhatsApp,Communication,90,1,Relaxing,0,2,4
+2026-12-11 02:48:03.434022,Instagram,Social Media,64,6,Preparing for exams,1,2,4
+2026-12-11 03:20:06.486486,Facebook,Social Media,64,9,Completing an assignment,1,3,4
+2026-12-11 03:52:09.538950,Python IDE,Productivity,34,1,Completing an assignment,0,3,4
+2026-12-11 04:24:12.591414,Instagram,Social Media,121,3,Completing an assignment,0,4,4
+2026-12-11 04:56:15.643879,Notion,Productivity,45,2,Studying Python,0,4,4
+2026-12-11 05:28:18.696343,Google Classroom,Education,85,2,Preparing for exams,0,5,4
+2026-12-11 06:00:21.748807,Google Classroom,Education,21,1,Preparing for exams,0,6,4
+2026-12-11 06:32:24.801271,Facebook,Social Media,84,0,Working on a project,1,6,4
+2026-12-11 07:04:27.853736,WhatsApp,Communication,19,2,Studying Python,0,7,4
+2026-12-11 07:36:30.906200,Chrome,Browsing,24,2,Studying Python,1,7,4
+2026-12-11 08:08:33.958664,Chrome,Browsing,27,5,Preparing for exams,0,8,4
+2026-12-11 08:40:37.011128,Instagram,Social Media,106,4,Preparing for exams,0,8,4
+2026-12-11 09:12:40.063593,WhatsApp,Communication,38,4,Relaxing,0,9,4
+2026-12-11 09:44:43.116057,Python IDE,Productivity,50,1,Working on a project,0,9,4
+2026-12-11 10:16:46.168521,Instagram,Social Media,50,5,Relaxing,1,10,4
+2026-12-11 10:48:49.220985,WhatsApp,Communication,35,4,Studying Python,0,10,4
+2026-12-11 11:20:52.273449,YouTube,Entertainment,137,4,Preparing for exams,1,11,4
+2026-12-11 11:52:55.325914,TikTok,Social Media,11,2,Working on a project,1,11,4
+2026-12-11 12:24:58.378378,TikTok,Social Media,18,4,No active task,1,12,4
+2026-12-11 12:57:01.430842,YouTube,Entertainment,98,2,Working on a project,1,12,4
+2026-12-11 13:29:04.483306,WhatsApp,Communication,78,0,Studying Python,0,13,4
+2026-12-11 14:01:07.535771,Instagram,Social Media,35,8,Studying Python,1,14,4
+2026-12-11 14:33:10.588235,YouTube,Entertainment,83,2,Relaxing,1,14,4
+2026-12-11 15:05:13.640699,YouTube,Entertainment,143,2,Preparing for exams,0,15,4
+2026-12-11 15:37:16.693163,Instagram,Social Media,25,2,Working on a project,0,15,4
+2026-12-11 16:09:19.745627,Google Classroom,Education,72,0,Studying Python,0,16,4
+2026-12-11 16:41:22.798092,Facebook,Social Media,108,5,Studying Python,1,16,4
+2026-12-11 17:13:25.850556,Python IDE,Productivity,10,2,Relaxing,0,17,4
+2026-12-11 17:45:28.903020,Google Classroom,Education,50,1,Preparing for exams,0,17,4
+2026-12-11 18:17:31.955484,Instagram,Social Media,21,2,No active task,0,18,4
+2026-12-11 18:49:35.007949,Instagram,Social Media,56,7,Working on a project,1,18,4
+2026-12-11 19:21:38.060413,WhatsApp,Communication,57,0,No active task,0,19,4
+2026-12-11 19:53:41.112877,Netflix,Entertainment,46,7,Studying Python,1,19,4
+2026-12-11 20:25:44.165341,TikTok,Social Media,10,4,Completing an assignment,1,20,4
+2026-12-11 20:57:47.217806,Netflix,Entertainment,92,4,Preparing for exams,1,20,4
+2026-12-11 21:29:50.270270,Facebook,Social Media,53,1,No active task,0,21,4
+2026-12-11 22:01:53.322734,Facebook,Social Media,24,3,Working on a project,0,22,4
+2026-12-11 22:33:56.375198,Python IDE,Productivity,19,0,Completing an assignment,0,22,4
+2026-12-11 23:05:59.427662,Instagram,Social Media,104,2,Working on a project,0,23,4
+2026-12-11 23:38:02.480127,YouTube,Entertainment,127,1,Working on a project,1,23,4
+2026-12-12 00:10:05.532591,Python IDE,Productivity,16,1,Studying Python,0,0,5
+2026-12-12 00:42:08.585055,Facebook,Social Media,36,8,Completing an assignment,1,0,5
+2026-12-12 01:14:11.637519,WhatsApp,Communication,34,1,Preparing for exams,0,1,5
+2026-12-12 01:46:14.689984,TikTok,Social Media,54,5,Completing an assignment,0,1,5
+2026-12-12 02:18:17.742448,Facebook,Social Media,87,2,Working on a project,0,2,5
+2026-12-12 02:50:20.794912,WhatsApp,Communication,65,1,Completing an assignment,0,2,5
+2026-12-12 03:22:23.847376,Google Classroom,Education,24,2,Studying Python,0,3,5
+2026-12-12 03:54:26.899841,Python IDE,Productivity,52,0,Studying Python,0,3,5
+2026-12-12 04:26:29.952305,TikTok,Social Media,39,6,Studying Python,0,4,5
+2026-12-12 04:58:33.004769,Instagram,Social Media,93,5,Preparing for exams,1,4,5
+2026-12-12 05:30:36.057233,Facebook,Social Media,13,5,Working on a project,1,5,5
+2026-12-12 06:02:39.109697,Python IDE,Productivity,37,1,No active task,0,6,5
+2026-12-12 06:34:42.162162,YouTube,Entertainment,11,2,Completing an assignment,0,6,5
+2026-12-12 07:06:45.214626,Chrome,Browsing,27,3,Completing an assignment,0,7,5
+2026-12-12 07:38:48.267090,Chrome,Browsing,127,3,Relaxing,0,7,5
+2026-12-12 08:10:51.319554,YouTube,Entertainment,13,2,Relaxing,1,8,5
+2026-12-12 08:42:54.372019,Facebook,Social Media,50,2,Relaxing,0,8,5
+2026-12-12 09:14:57.424483,Instagram,Social Media,13,9,Completing an assignment,0,9,5
+2026-12-12 09:47:00.476947,TikTok,Social Media,47,10,Completing an assignment,1,9,5
+2026-12-12 10:19:03.529411,Facebook,Social Media,33,6,Relaxing,0,10,5
+2026-12-12 10:51:06.581875,Google Classroom,Education,10,2,Studying Python,0,10,5
+2026-12-12 11:23:09.634340,Netflix,Entertainment,80,3,Completing an assignment,1,11,5
+2026-12-12 11:55:12.686804,Facebook,Social Media,53,3,Relaxing,1,11,5
+2026-12-12 12:27:15.739268,Netflix,Entertainment,84,0,Working on a project,1,12,5
+2026-12-12 12:59:18.791732,WhatsApp,Communication,23,1,Preparing for exams,0,12,5
+2026-12-12 13:31:21.844197,TikTok,Social Media,18,6,Working on a project,0,13,5
+2026-12-12 14:03:24.896661,Instagram,Social Media,111,8,Preparing for exams,1,14,5
+2026-12-12 14:35:27.949125,Chrome,Browsing,60,1,Completing an assignment,0,14,5
+2026-12-12 15:07:31.001589,Facebook,Social Media,63,10,Studying Python,1,15,5
+2026-12-12 15:39:34.054054,WhatsApp,Communication,90,0,No active task,0,15,5
+2026-12-12 16:11:37.106518,TikTok,Social Media,146,2,Preparing for exams,1,16,5
+2026-12-12 16:43:40.158982,Instagram,Social Media,60,6,Completing an assignment,0,16,5
+2026-12-12 17:15:43.211446,YouTube,Entertainment,30,6,Studying Python,1,17,5
+2026-12-12 17:47:46.263910,Facebook,Social Media,36,5,Studying Python,1,17,5
+2026-12-12 18:19:49.316375,YouTube,Entertainment,33,6,Preparing for exams,1,18,5
+2026-12-12 18:51:52.368839,Netflix,Entertainment,31,2,Preparing for exams,0,18,5
+2026-12-12 19:23:55.421303,Instagram,Social Media,10,1,Completing an assignment,1,19,5
+2026-12-12 19:55:58.473767,TikTok,Social Media,34,0,Preparing for exams,1,19,5
+2026-12-12 20:28:01.526232,YouTube,Entertainment,111,1,Preparing for exams,1,20,5
+2026-12-12 21:00:04.578696,Instagram,Social Media,261,5,Studying Python,1,21,5
+2026-12-12 21:32:07.631160,Facebook,Social Media,66,4,No active task,0,21,5
+2026-12-12 22:04:10.683624,Chrome,Browsing,32,2,Studying Python,0,22,5
+2026-12-12 22:36:13.736089,Instagram,Social Media,208,0,Working on a project,0,22,5
+2026-12-12 23:08:16.788553,Instagram,Social Media,93,7,Completing an assignment,1,23,5
+2026-12-12 23:40:19.841017,Instagram,Social Media,60,5,Studying Python,1,23,5
+2026-12-13 00:12:22.893481,Google Classroom,Education,44,1,Relaxing,0,0,6
+2026-12-13 00:44:25.945945,Facebook,Social Media,50,6,Studying Python,1,0,6
+2026-12-13 01:16:28.998410,TikTok,Social Media,130,8,Completing an assignment,1,1,6
+2026-12-13 01:48:32.050874,TikTok,Social Media,208,2,Studying Python,1,1,6
+2026-12-13 02:20:35.103338,Chrome,Browsing,30,0,Relaxing,0,2,6
+2026-12-13 02:52:38.155802,Netflix,Entertainment,28,1,Working on a project,1,2,6
+2026-12-13 03:24:41.208267,Facebook,Social Media,182,3,Working on a project,1,3,6
+2026-12-13 03:56:44.260731,Notion,Productivity,103,0,Working on a project,0,3,6
+2026-12-13 04:28:47.313195,Instagram,Social Media,42,5,Preparing for exams,1,4,6
+2026-12-13 05:00:50.365659,YouTube,Entertainment,29,0,Relaxing,0,5,6
+2026-12-13 05:32:53.418124,WhatsApp,Communication,35,0,Completing an assignment,0,5,6
+2026-12-13 06:04:56.470588,Notion,Productivity,45,2,Working on a project,0,6,6
+2026-12-13 06:36:59.523052,Facebook,Social Media,203,5,Relaxing,1,6,6
+2026-12-13 07:09:02.575516,Chrome,Browsing,217,4,Preparing for exams,1,7,6
+2026-12-13 07:41:05.627980,Instagram,Social Media,97,6,No active task,1,7,6
+2026-12-13 08:13:08.680445,WhatsApp,Communication,39,0,Relaxing,0,8,6
+2026-12-13 08:45:11.732909,Chrome,Browsing,10,2,No active task,0,8,6
+2026-12-13 09:17:14.785373,TikTok,Social Media,102,7,Studying Python,1,9,6
+2026-12-13 09:49:17.837837,TikTok,Social Media,51,4,Working on a project,1,9,6
+2026-12-13 10:21:20.890302,Facebook,Social Media,183,4,Preparing for exams,0,10,6
+2026-12-13 10:53:23.942766,Python IDE,Productivity,29,3,Studying Python,0,10,6
+2026-12-13 11:25:26.995230,Facebook,Social Media,319,7,Studying Python,1,11,6
+2026-12-13 11:57:30.047694,Instagram,Social Media,21,3,Studying Python,0,11,6
+2026-12-13 12:29:33.100158,TikTok,Social Media,156,2,Working on a project,1,12,6
+2026-12-13 13:01:36.152623,Google Classroom,Education,135,2,Working on a project,0,13,6
+2026-12-13 13:33:39.205087,Instagram,Social Media,104,3,Completing an assignment,0,13,6
+2026-12-13 14:05:42.257551,Python IDE,Productivity,59,1,Studying Python,0,14,6
+2026-12-13 14:37:45.310015,Chrome,Browsing,97,1,Preparing for exams,0,14,6
+2026-12-13 15:09:48.362480,Notion,Productivity,46,2,No active task,0,15,6
+2026-12-13 15:41:51.414944,Instagram,Social Media,135,5,Preparing for exams,1,15,6
+2026-12-13 16:13:54.467408,TikTok,Social Media,49,4,Relaxing,0,16,6
+2026-12-13 16:45:57.519872,YouTube,Entertainment,43,1,Studying Python,0,16,6
+2026-12-13 17:18:00.572337,Facebook,Social Media,31,7,Preparing for exams,1,17,6
+2026-12-13 17:50:03.624801,Google Classroom,Education,41,1,Completing an assignment,0,17,6
+2026-12-13 18:22:06.677265,YouTube,Entertainment,98,2,Completing an assignment,1,18,6
+2026-12-13 18:54:09.729729,Facebook,Social Media,58,9,Studying Python,1,18,6
+2026-12-13 19:26:12.782193,Chrome,Browsing,71,1,Studying Python,0,19,6
+2026-12-13 19:58:15.834658,Facebook,Social Media,129,8,Studying Python,0,19,6
+2026-12-13 20:30:18.887122,Facebook,Social Media,92,1,Studying Python,1,20,6
+2026-12-13 21:02:21.939586,Notion,Productivity,52,1,No active task,0,21,6
+2026-12-13 21:34:24.992050,Instagram,Social Media,68,1,Studying Python,0,21,6
+2026-12-13 22:06:28.044515,Netflix,Entertainment,63,2,Relaxing,1,22,6
+2026-12-13 22:38:31.096979,Instagram,Social Media,220,7,Studying Python,1,22,6
+2026-12-13 23:10:34.149443,Chrome,Browsing,136,1,Relaxing,1,23,6
+2026-12-13 23:42:37.201907,Instagram,Social Media,10,6,Preparing for exams,1,23,6
+2026-12-14 00:14:40.254372,Facebook,Social Media,22,4,Preparing for exams,1,0,0
+2026-12-14 00:46:43.306836,YouTube,Entertainment,62,7,Preparing for exams,1,0,0
+2026-12-14 01:18:46.359300,Notion,Productivity,32,0,Preparing for exams,0,1,0
+2026-12-14 01:50:49.411764,Instagram,Social Media,143,1,Working on a project,0,1,0
+2026-12-14 02:22:52.464228,Instagram,Social Media,69,5,Relaxing,0,2,0
+2026-12-14 02:54:55.516693,TikTok,Social Media,44,4,Completing an assignment,0,2,0
+2026-12-14 03:26:58.569157,YouTube,Entertainment,67,0,Working on a project,1,3,0
+2026-12-14 03:59:01.621621,Python IDE,Productivity,62,1,No active task,0,3,0
+2026-12-14 04:31:04.674085,Instagram,Social Media,22,1,Completing an assignment,1,4,0
+2026-12-14 05:03:07.726550,TikTok,Social Media,18,8,Studying Python,0,5,0
+2026-12-14 05:35:10.779014,WhatsApp,Communication,30,0,No active task,0,5,0
+2026-12-14 06:07:13.831478,Python IDE,Productivity,48,3,Studying Python,0,6,0
+2026-12-14 06:39:16.883942,Netflix,Entertainment,89,6,Preparing for exams,0,6,0
+2026-12-14 07:11:19.936406,Python IDE,Productivity,58,3,Completing an assignment,0,7,0
+2026-12-14 07:43:22.988871,Chrome,Browsing,40,5,Studying Python,1,7,0
+2026-12-14 08:15:26.041335,WhatsApp,Communication,228,2,Completing an assignment,0,8,0
+2026-12-14 08:47:29.093799,Google Classroom,Education,29,2,No active task,0,8,0
+2026-12-14 09:19:32.146263,YouTube,Entertainment,294,2,Relaxing,1,9,0
+2026-12-14 09:51:35.198728,Python IDE,Productivity,25,0,Completing an assignment,0,9,0
+2026-12-14 10:23:38.251192,Chrome,Browsing,189,1,Relaxing,0,10,0
+2026-12-14 10:55:41.303656,Netflix,Entertainment,16,2,Relaxing,1,10,0
+2026-12-14 11:27:44.356120,Python IDE,Productivity,67,2,Relaxing,0,11,0
+2026-12-14 11:59:47.408585,Notion,Productivity,31,3,Completing an assignment,0,11,0
+2026-12-14 12:31:50.461049,Python IDE,Productivity,58,2,Completing an assignment,0,12,0
+2026-12-14 13:03:53.513513,Facebook,Social Media,185,7,Preparing for exams,1,13,0
+2026-12-14 13:35:56.565977,YouTube,Entertainment,79,3,Working on a project,0,13,0
+2026-12-14 14:07:59.618441,Python IDE,Productivity,46,1,Relaxing,0,14,0
+2026-12-14 14:40:02.670906,TikTok,Social Media,56,2,No active task,0,14,0
+2026-12-14 15:12:05.723370,Facebook,Social Media,49,7,Completing an assignment,1,15,0
+2026-12-14 15:44:08.775834,Chrome,Browsing,47,3,Completing an assignment,1,15,0
+2026-12-14 16:16:11.828298,YouTube,Entertainment,19,5,Completing an assignment,1,16,0
+2026-12-14 16:48:14.880763,Instagram,Social Media,18,4,Working on a project,1,16,0
+2026-12-14 17:20:17.933227,Facebook,Social Media,74,6,Studying Python,1,17,0
+2026-12-14 17:52:20.985691,TikTok,Social Media,51,8,Studying Python,1,17,0
+2026-12-14 18:24:24.038155,WhatsApp,Communication,25,1,Studying Python,0,18,0
+2026-12-14 18:56:27.090620,Google Classroom,Education,38,0,Completing an assignment,0,18,0
+2026-12-14 19:28:30.143084,YouTube,Entertainment,94,0,Working on a project,1,19,0
+2026-12-14 20:00:33.195548,Facebook,Social Media,11,2,Relaxing,1,20,0
+2026-12-14 20:32:36.248012,Chrome,Browsing,25,11,Preparing for exams,1,20,0
+2026-12-14 21:04:39.300476,WhatsApp,Communication,15,0,Relaxing,0,21,0
+2026-12-14 21:36:42.352941,Notion,Productivity,14,1,No active task,0,21,0
+2026-12-14 22:08:45.405405,Chrome,Browsing,112,0,Relaxing,0,22,0
+2026-12-14 22:40:48.457869,YouTube,Entertainment,25,3,Studying Python,1,22,0
+2026-12-14 23:12:51.510333,Facebook,Social Media,21,2,Working on a project,1,23,0
+2026-12-14 23:44:54.562798,Google Classroom,Education,131,0,Preparing for exams,0,23,0
+2026-12-15 00:16:57.615262,YouTube,Entertainment,87,8,Preparing for exams,0,0,1
+2026-12-15 00:49:00.667726,Instagram,Social Media,27,4,Relaxing,0,0,1
+2026-12-15 01:21:03.720190,TikTok,Social Media,44,6,Preparing for exams,1,1,1
+2026-12-15 01:53:06.772655,Facebook,Social Media,79,6,Studying Python,1,1,1
+2026-12-15 02:25:09.825119,YouTube,Entertainment,67,5,Preparing for exams,1,2,1
+2026-12-15 02:57:12.877583,Chrome,Browsing,14,5,Studying Python,1,2,1
+2026-12-15 03:29:15.930047,WhatsApp,Communication,24,0,Studying Python,0,3,1
+2026-12-15 04:01:18.982511,WhatsApp,Communication,33,2,Completing an assignment,0,4,1
+2026-12-15 04:33:22.034976,Facebook,Social Media,51,5,Preparing for exams,1,4,1
+2026-12-15 05:05:25.087440,WhatsApp,Communication,19,0,Preparing for exams,0,5,1
+2026-12-15 05:37:28.139904,Chrome,Browsing,11,1,Preparing for exams,0,5,1
+2026-12-15 06:09:31.192368,YouTube,Entertainment,248,0,Studying Python,0,6,1
+2026-12-15 06:41:34.244833,Notion,Productivity,14,1,Working on a project,0,6,1
+2026-12-15 07:13:37.297297,Notion,Productivity,29,1,Studying Python,0,7,1
+2026-12-15 07:45:40.349761,Chrome,Browsing,62,1,Preparing for exams,0,7,1
+2026-12-15 08:17:43.402225,WhatsApp,Communication,77,3,Completing an assignment,0,8,1
+2026-12-15 08:49:46.454689,Python IDE,Productivity,31,0,Preparing for exams,0,8,1
+2026-12-15 09:21:49.507154,Chrome,Browsing,20,5,Preparing for exams,1,9,1
+2026-12-15 09:53:52.559618,Notion,Productivity,14,1,Completing an assignment,0,9,1
+2026-12-15 10:25:55.612082,Facebook,Social Media,560,1,Working on a project,1,10,1
+2026-12-15 10:57:58.664546,Chrome,Browsing,59,2,Studying Python,1,10,1
+2026-12-15 11:30:01.717011,Google Classroom,Education,16,0,No active task,0,11,1
+2026-12-15 12:02:04.769475,Notion,Productivity,44,1,Studying Python,0,12,1
+2026-12-15 12:34:07.821939,Facebook,Social Media,76,5,Studying Python,1,12,1
+2026-12-15 13:06:10.874403,Instagram,Social Media,23,5,Studying Python,1,13,1
+2026-12-15 13:38:13.926868,YouTube,Entertainment,250,2,No active task,1,13,1
+2026-12-15 14:10:16.979332,Instagram,Social Media,436,6,Studying Python,1,14,1
+2026-12-15 14:42:20.031796,TikTok,Social Media,31,3,Studying Python,0,14,1
+2026-12-15 15:14:23.084260,TikTok,Social Media,106,9,Preparing for exams,1,15,1
+2026-12-15 15:46:26.136724,Facebook,Social Media,42,2,Working on a project,1,15,1
+2026-12-15 16:18:29.189189,WhatsApp,Communication,35,0,Preparing for exams,0,16,1
+2026-12-15 16:50:32.241653,TikTok,Social Media,55,13,Studying Python,1,16,1
+2026-12-15 17:22:35.294117,WhatsApp,Communication,110,2,Studying Python,0,17,1
+2026-12-15 17:54:38.346581,TikTok,Social Media,43,6,Studying Python,1,17,1
+2026-12-15 18:26:41.399046,Notion,Productivity,23,0,Completing an assignment,0,18,1
+2026-12-15 18:58:44.451510,WhatsApp,Communication,16,0,Relaxing,0,18,1
+2026-12-15 19:30:47.503974,Netflix,Entertainment,42,0,Working on a project,0,19,1
+2026-12-15 20:02:50.556438,Facebook,Social Media,67,7,No active task,1,20,1
+2026-12-15 20:34:53.608903,Netflix,Entertainment,25,2,Relaxing,0,20,1
+2026-12-15 21:06:56.661367,Google Classroom,Education,53,2,Studying Python,0,21,1
+2026-12-15 21:38:59.713831,Facebook,Social Media,59,3,Completing an assignment,1,21,1
+2026-12-15 22:11:02.766295,YouTube,Entertainment,57,2,Studying Python,1,22,1
+2026-12-15 22:43:05.818759,Facebook,Social Media,39,3,Studying Python,1,22,1
+2026-12-15 23:15:08.871224,Facebook,Social Media,63,5,Studying Python,1,23,1
+2026-12-15 23:47:11.923688,YouTube,Entertainment,27,1,No active task,0,23,1
+2026-12-16 00:19:14.976152,Netflix,Entertainment,58,2,No active task,0,0,2
+2026-12-16 00:51:18.028616,Notion,Productivity,160,0,Relaxing,0,0,2
+2026-12-16 01:23:21.081081,Instagram,Social Media,87,3,Working on a project,1,1,2
+2026-12-16 01:55:24.133545,Instagram,Social Media,105,5,Studying Python,1,1,2
+2026-12-16 02:27:27.186009,WhatsApp,Communication,76,0,Preparing for exams,0,2,2
+2026-12-16 02:59:30.238473,WhatsApp,Communication,19,1,Studying Python,0,2,2
+2026-12-16 03:31:33.290937,TikTok,Social Media,23,5,Studying Python,1,3,2
+2026-12-16 04:03:36.343402,Instagram,Social Media,48,10,Studying Python,1,4,2
+2026-12-16 04:35:39.395866,YouTube,Entertainment,33,2,Studying Python,1,4,2
+2026-12-16 05:07:42.448330,Google Classroom,Education,15,1,Studying Python,0,5,2
+2026-12-16 05:39:45.500794,Netflix,Entertainment,134,6,Preparing for exams,1,5,2
+2026-12-16 06:11:48.553259,Python IDE,Productivity,80,0,Studying Python,0,6,2
+2026-12-16 06:43:51.605723,TikTok,Social Media,76,4,Relaxing,1,6,2
+2026-12-16 07:15:54.658187,Chrome,Browsing,69,1,Relaxing,0,7,2
+2026-12-16 07:47:57.710651,Netflix,Entertainment,330,0,Working on a project,1,7,2
+2026-12-16 08:20:00.763116,Chrome,Browsing,40,5,Preparing for exams,0,8,2
+2026-12-16 08:52:03.815580,WhatsApp,Communication,28,2,Relaxing,0,8,2
+2026-12-16 09:24:06.868044,Netflix,Entertainment,286,4,Studying Python,0,9,2
+2026-12-16 09:56:09.920508,Instagram,Social Media,66,5,Studying Python,0,9,2
+2026-12-16 10:28:12.972972,WhatsApp,Communication,42,2,Relaxing,0,10,2
+2026-12-16 11:00:16.025437,Python IDE,Productivity,21,2,Working on a project,0,11,2
+2026-12-16 11:32:19.077901,Chrome,Browsing,36,2,No active task,0,11,2
+2026-12-16 12:04:22.130365,Instagram,Social Media,18,5,Completing an assignment,1,12,2
+2026-12-16 12:36:25.182829,TikTok,Social Media,10,7,Preparing for exams,1,12,2
+2026-12-16 13:08:28.235294,YouTube,Entertainment,58,4,Studying Python,0,13,2
+2026-12-16 13:40:31.287758,Netflix,Entertainment,55,2,No active task,0,13,2
+2026-12-16 14:12:34.340222,TikTok,Social Media,56,1,Studying Python,1,14,2
+2026-12-16 14:44:37.392686,TikTok,Social Media,713,4,Completing an assignment,1,14,2
+2026-12-16 15:16:40.445151,Python IDE,Productivity,11,3,Relaxing,0,15,2
+2026-12-16 15:48:43.497615,Instagram,Social Media,55,6,Preparing for exams,0,15,2
+2026-12-16 16:20:46.550079,Chrome,Browsing,46,1,Working on a project,1,16,2
+2026-12-16 16:52:49.602543,Python IDE,Productivity,28,2,Preparing for exams,0,16,2
+2026-12-16 17:24:52.655007,Chrome,Browsing,124,3,No active task,0,17,2
+2026-12-16 17:56:55.707472,Netflix,Entertainment,114,6,Studying Python,1,17,2
+2026-12-16 18:28:58.759936,Facebook,Social Media,42,5,Completing an assignment,0,18,2
+2026-12-16 19:01:01.812400,WhatsApp,Communication,27,1,Studying Python,0,19,2
+2026-12-16 19:33:04.864864,Facebook,Social Media,50,5,Studying Python,1,19,2
+2026-12-16 20:05:07.917329,TikTok,Social Media,26,1,Working on a project,0,20,2
+2026-12-16 20:37:10.969793,WhatsApp,Communication,14,1,Completing an assignment,0,20,2
+2026-12-16 21:09:14.022257,Facebook,Social Media,15,1,Working on a project,0,21,2
+2026-12-16 21:41:17.074721,Instagram,Social Media,112,3,Preparing for exams,0,21,2
+2026-12-16 22:13:20.127186,TikTok,Social Media,59,1,Working on a project,0,22,2
+2026-12-16 22:45:23.179650,TikTok,Social Media,44,1,Working on a project,0,22,2
+2026-12-16 23:17:26.232114,TikTok,Social Media,33,3,Studying Python,0,23,2
+2026-12-16 23:49:29.284578,Facebook,Social Media,41,3,Relaxing,1,23,2
+2026-12-17 00:21:32.337042,Instagram,Social Media,67,8,Working on a project,1,0,3
+2026-12-17 00:53:35.389507,TikTok,Social Media,243,4,Studying Python,0,0,3
+2026-12-17 01:25:38.441971,Chrome,Browsing,15,1,Working on a project,0,1,3
+2026-12-17 01:57:41.494435,Python IDE,Productivity,19,1,Preparing for exams,0,1,3
+2026-12-17 02:29:44.546899,Chrome,Browsing,59,4,Preparing for exams,1,2,3
+2026-12-17 03:01:47.599364,Facebook,Social Media,132,3,Studying Python,1,3,3
+2026-12-17 03:33:50.651828,TikTok,Social Media,15,0,Studying Python,1,3,3
+2026-12-17 04:05:53.704292,Facebook,Social Media,98,2,No active task,0,4,3
+2026-12-17 04:37:56.756756,TikTok,Social Media,42,5,Studying Python,1,4,3
+2026-12-17 05:09:59.809220,Instagram,Social Media,80,5,Completing an assignment,1,5,3
+2026-12-17 05:42:02.861685,WhatsApp,Communication,10,0,Studying Python,0,5,3
+2026-12-17 06:14:05.914149,Google Classroom,Education,34,2,Studying Python,0,6,3
+2026-12-17 06:46:08.966613,Python IDE,Productivity,20,0,Working on a project,0,6,3
+2026-12-17 07:18:12.019077,YouTube,Entertainment,61,1,Working on a project,0,7,3
+2026-12-17 07:50:15.071542,Netflix,Entertainment,36,1,Preparing for exams,1,7,3
+2026-12-17 08:22:18.124006,YouTube,Entertainment,103,2,Relaxing,1,8,3
+2026-12-17 08:54:21.176470,Chrome,Browsing,52,3,Completing an assignment,1,8,3
+2026-12-17 09:26:24.228934,WhatsApp,Communication,133,1,Studying Python,0,9,3
+2026-12-17 09:58:27.281399,TikTok,Social Media,556,2,No active task,1,9,3
+2026-12-17 10:30:30.333863,TikTok,Social Media,34,1,Working on a project,0,10,3
+2026-12-17 11:02:33.386327,Python IDE,Productivity,17,2,Studying Python,0,11,3
+2026-12-17 11:34:36.438791,YouTube,Entertainment,32,4,No active task,0,11,3
+2026-12-17 12:06:39.491255,Chrome,Browsing,126,3,Completing an assignment,1,12,3
+2026-12-17 12:38:42.543720,Instagram,Social Media,13,10,Preparing for exams,1,12,3
+2026-12-17 13:10:45.596184,Instagram,Social Media,167,6,Studying Python,1,13,3
+2026-12-17 13:42:48.648648,YouTube,Entertainment,15,2,Relaxing,0,13,3
+2026-12-17 14:14:51.701112,Chrome,Browsing,74,1,Completing an assignment,1,14,3
+2026-12-17 14:46:54.753577,Netflix,Entertainment,11,5,Completing an assignment,1,14,3
+2026-12-17 15:18:57.806041,Notion,Productivity,20,4,Completing an assignment,0,15,3
+2026-12-17 15:51:00.858505,TikTok,Social Media,40,3,Relaxing,0,15,3
+2026-12-17 16:23:03.910969,Instagram,Social Media,367,3,Working on a project,1,16,3
+2026-12-17 16:55:06.963434,Chrome,Browsing,49,5,Studying Python,1,16,3
+2026-12-17 17:27:10.015898,YouTube,Entertainment,83,2,Working on a project,0,17,3
+2026-12-17 17:59:13.068362,TikTok,Social Media,63,4,Working on a project,0,17,3
+2026-12-17 18:31:16.120826,TikTok,Social Media,64,3,Working on a project,0,18,3
+2026-12-17 19:03:19.173290,YouTube,Entertainment,51,4,Studying Python,0,19,3
+2026-12-17 19:35:22.225755,Netflix,Entertainment,294,1,Relaxing,0,19,3
+2026-12-17 20:07:25.278219,Facebook,Social Media,25,6,No active task,0,20,3
+2026-12-17 20:39:28.330683,YouTube,Entertainment,17,4,Preparing for exams,1,20,3
+2026-12-17 21:11:31.383147,Netflix,Entertainment,10,4,Studying Python,0,21,3
+2026-12-17 21:43:34.435612,YouTube,Entertainment,31,2,Relaxing,0,21,3
+2026-12-17 22:15:37.488076,TikTok,Social Media,27,2,No active task,0,22,3
+2026-12-17 22:47:40.540540,TikTok,Social Media,23,2,Studying Python,1,22,3
+2026-12-17 23:19:43.593004,Instagram,Social Media,55,4,Completing an assignment,1,23,3
+2026-12-17 23:51:46.645468,WhatsApp,Communication,31,0,No active task,0,23,3
+2026-12-18 00:23:49.697933,Facebook,Social Media,58,3,Preparing for exams,0,0,4
+2026-12-18 00:55:52.750397,Facebook,Social Media,22,4,Completing an assignment,0,0,4
+2026-12-18 01:27:55.802861,TikTok,Social Media,79,6,Studying Python,1,1,4
+2026-12-18 01:59:58.855325,TikTok,Social Media,92,9,Completing an assignment,1,1,4
+2026-12-18 02:32:01.907790,Instagram,Social Media,83,4,Relaxing,0,2,4
+2026-12-18 03:04:04.960254,Facebook,Social Media,110,5,Studying Python,1,3,4
+2026-12-18 03:36:08.012718,YouTube,Entertainment,237,4,Completing an assignment,1,3,4
+2026-12-18 04:08:11.065182,TikTok,Social Media,43,6,Preparing for exams,1,4,4
+2026-12-18 04:40:14.117647,Netflix,Entertainment,141,1,No active task,0,4,4
+2026-12-18 05:12:17.170111,TikTok,Social Media,92,4,Completing an assignment,1,5,4
+2026-12-18 05:44:20.222575,YouTube,Entertainment,16,0,Working on a project,0,5,4
+2026-12-18 06:16:23.275039,WhatsApp,Communication,52,2,Working on a project,0,6,4
+2026-12-18 06:48:26.327503,Python IDE,Productivity,48,0,Preparing for exams,0,6,4
+2026-12-18 07:20:29.379968,TikTok,Social Media,51,5,Completing an assignment,1,7,4
+2026-12-18 07:52:32.432432,YouTube,Entertainment,30,1,Preparing for exams,1,7,4
+2026-12-18 08:24:35.484896,Notion,Productivity,44,0,No active task,0,8,4
+2026-12-18 08:56:38.537360,Python IDE,Productivity,45,0,Completing an assignment,0,8,4
+2026-12-18 09:28:41.589825,Chrome,Browsing,28,7,Completing an assignment,1,9,4
+2026-12-18 10:00:44.642289,TikTok,Social Media,52,7,Studying Python,1,10,4
+2026-12-18 10:32:47.694753,Facebook,Social Media,117,3,Working on a project,1,10,4
+2026-12-18 11:04:50.747217,TikTok,Social Media,53,3,Studying Python,1,11,4
+2026-12-18 11:36:53.799682,Python IDE,Productivity,30,4,Studying Python,0,11,4
+2026-12-18 12:08:56.852146,Google Classroom,Education,81,2,Preparing for exams,0,12,4
+2026-12-18 12:40:59.904610,YouTube,Entertainment,59,2,Studying Python,0,12,4
+2026-12-18 13:13:02.957074,TikTok,Social Media,70,3,No active task,1,13,4
+2026-12-18 13:45:06.009538,Instagram,Social Media,22,4,Completing an assignment,1,13,4
+2026-12-18 14:17:09.062003,WhatsApp,Communication,54,3,No active task,0,14,4
+2026-12-18 14:49:12.114467,Netflix,Entertainment,29,4,Studying Python,1,14,4
+2026-12-18 15:21:15.166931,WhatsApp,Communication,43,4,Preparing for exams,0,15,4
+2026-12-18 15:53:18.219395,TikTok,Social Media,33,3,Working on a project,0,15,4
+2026-12-18 16:25:21.271860,Notion,Productivity,22,5,Completing an assignment,1,16,4
+2026-12-18 16:57:24.324324,WhatsApp,Communication,24,2,No active task,0,16,4
+2026-12-18 17:29:27.376788,Netflix,Entertainment,10,7,Preparing for exams,1,17,4
+2026-12-18 18:01:30.429252,Chrome,Browsing,30,1,Completing an assignment,0,18,4
+2026-12-18 18:33:33.481717,YouTube,Entertainment,66,2,Studying Python,1,18,4
+2026-12-18 19:05:36.534181,Facebook,Social Media,72,4,Studying Python,1,19,4
+2026-12-18 19:37:39.586645,Instagram,Social Media,24,5,Completing an assignment,0,19,4
+2026-12-18 20:09:42.639109,Chrome,Browsing,37,0,Working on a project,1,20,4
+2026-12-18 20:41:45.691573,Python IDE,Productivity,54,0,Completing an assignment,0,20,4
+2026-12-18 21:13:48.744038,Chrome,Browsing,75,7,Studying Python,1,21,4
+2026-12-18 21:45:51.796502,Instagram,Social Media,29,8,Studying Python,1,21,4
+2026-12-18 22:17:54.848966,Chrome,Browsing,183,2,Studying Python,0,22,4
+2026-12-18 22:49:57.901430,TikTok,Social Media,66,4,Studying Python,0,22,4
+2026-12-18 23:22:00.953895,YouTube,Entertainment,28,3,Preparing for exams,1,23,4
+2026-12-18 23:54:04.006359,Facebook,Social Media,37,5,Studying Python,1,23,4
+2026-12-19 00:26:07.058823,TikTok,Social Media,245,0,Working on a project,1,0,5
+2026-12-19 00:58:10.111287,Facebook,Social Media,189,1,Preparing for exams,0,0,5
+2026-12-19 01:30:13.163751,Notion,Productivity,69,1,Relaxing,0,1,5
+2026-12-19 02:02:16.216216,YouTube,Entertainment,100,1,Working on a project,1,2,5
+2026-12-19 02:34:19.268680,TikTok,Social Media,104,5,Relaxing,1,2,5
+2026-12-19 03:06:22.321144,Chrome,Browsing,27,2,Working on a project,1,3,5
+2026-12-19 03:38:25.373608,Instagram,Social Media,22,2,Working on a project,0,3,5
+2026-12-19 04:10:28.426073,TikTok,Social Media,10,4,Completing an assignment,1,4,5
+2026-12-19 04:42:31.478537,Netflix,Entertainment,27,0,Completing an assignment,1,4,5
+2026-12-19 05:14:34.531001,Notion,Productivity,33,0,No active task,0,5,5
+2026-12-19 05:46:37.583465,YouTube,Entertainment,297,0,Working on a project,1,5,5
+2026-12-19 06:18:40.635930,Google Classroom,Education,44,0,Preparing for exams,0,6,5
+2026-12-19 06:50:43.688394,TikTok,Social Media,41,5,Completing an assignment,1,6,5
+2026-12-19 07:22:46.740858,Google Classroom,Education,19,0,Studying Python,0,7,5
+2026-12-19 07:54:49.793322,Facebook,Social Media,26,6,Preparing for exams,1,7,5
+2026-12-19 08:26:52.845786,YouTube,Entertainment,54,0,Relaxing,1,8,5
+2026-12-19 08:58:55.898251,Instagram,Social Media,83,5,No active task,1,8,5
+2026-12-19 09:30:58.950715,Facebook,Social Media,121,6,Studying Python,1,9,5
+2026-12-19 10:03:02.003179,Instagram,Social Media,21,5,Studying Python,1,10,5
+2026-12-19 10:35:05.055643,Python IDE,Productivity,35,5,Preparing for exams,0,10,5
+2026-12-19 11:07:08.108108,WhatsApp,Communication,22,2,No active task,0,11,5
+2026-12-19 11:39:11.160572,Netflix,Entertainment,22,6,Studying Python,0,11,5
+2026-12-19 12:11:14.213036,Netflix,Entertainment,68,3,Completing an assignment,1,12,5
+2026-12-19 12:43:17.265500,Chrome,Browsing,182,3,Completing an assignment,1,12,5
+2026-12-19 13:15:20.317965,Chrome,Browsing,45,4,Completing an assignment,1,13,5
+2026-12-19 13:47:23.370429,YouTube,Entertainment,21,3,Studying Python,0,13,5
+2026-12-19 14:19:26.422893,WhatsApp,Communication,36,2,Relaxing,0,14,5
+2026-12-19 14:51:29.475357,TikTok,Social Media,183,3,Relaxing,0,14,5
+2026-12-19 15:23:32.527821,Instagram,Social Media,80,0,Working on a project,1,15,5
+2026-12-19 15:55:35.580286,TikTok,Social Media,52,9,Working on a project,0,15,5
+2026-12-19 16:27:38.632750,Facebook,Social Media,126,3,Relaxing,1,16,5
+2026-12-19 16:59:41.685214,WhatsApp,Communication,42,0,Relaxing,0,16,5
+2026-12-19 17:31:44.737678,WhatsApp,Communication,184,2,Studying Python,0,17,5
+2026-12-19 18:03:47.790143,Instagram,Social Media,64,3,Working on a project,0,18,5
+2026-12-19 18:35:50.842607,Chrome,Browsing,26,0,No active task,0,18,5
+2026-12-19 19:07:53.895071,Google Classroom,Education,25,1,Studying Python,0,19,5
+2026-12-19 19:39:56.947535,WhatsApp,Communication,40,0,Relaxing,0,19,5
+2026-12-19 20:12:00.000000,TikTok,Social Media,29,5,Relaxing,0,20,5
